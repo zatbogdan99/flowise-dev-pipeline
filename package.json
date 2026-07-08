@@ -1,0 +1,11 @@
+{
+  "name": "flowise-dev-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline multi-agent (Flowise -> agent-runner -> claude/codex CLI) refolosibil per proiect: branch -> plan -> implement -> review -> fix -> verify -> PR.",
+  "repository": "github:zatbogdan99/flowise-dev-pipeline",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
